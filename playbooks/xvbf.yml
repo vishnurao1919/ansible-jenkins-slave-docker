@@ -1,0 +1,11 @@
+---
+
+- name: Install xvbf
+  hosts: xvbf
+  become: true
+
+  roles:
+    - alban.andrieu.xvbf
+
+#  vars:
+#    xvbf_mirror: "http://albandrieu.com/download/xvbf/"
